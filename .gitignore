@@ -1,3 +1,8 @@
 node_modules/
 dist/
-.env*
+dist-ssr/
+*.local
+*.log
+.env
+.env.*
+!.env.example
